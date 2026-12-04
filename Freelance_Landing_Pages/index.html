@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>معرض أعمال صفحات الهبوط الاحترافية | Landing Pages Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --border: rgba(255, 255, 255, 0.1);
+      --ink: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Cairo', 'Segoe UI', Tahoma, sans-serif;
+      background: radial-gradient(circle at top, #1e293b 0%, #0f172a 60%);
+      color: var(--ink);
+      min-height: 100vh;
+      padding: 48px 18px;
+      line-height: 1.7;
+    }
+    .container { max-width: 1120px; margin: 0 auto; }
+    .hero { text-align: center; max-width: 720px; margin: 0 auto 48px; }
+    .pill {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: var(--accent);
+      padding: 5px 15px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: clamp(1.8rem, 3.6vw, 2.7rem); font-weight: 900; margin-bottom: 10px; }
+    .hero p { color: var(--muted); font-size: 1.04rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .card:hover { transform: translateY(-6px); border-color: var(--accent); }
+    .thumb { height: 210px; overflow: hidden; background: #0b0f17; }
+    .thumb img { width: 100%; height: 100%; object-fit: cover; }
+    .body { padding: 22px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
+    .tag { font-size: 0.78rem; font-weight: 800; color: var(--accent); margin-bottom: 6px; display: block; }
+    .card h2 { font-size: 1.2rem; font-weight: 900; margin-bottom: 8px; }
+    .card p { font-size: 0.9rem; color: var(--muted); }
+    .btn {
+      display: block;
+      text-align: center;
+      background: var(--accent);
+      color: #0f172a;
+      font-weight: 900;
+      padding: 12px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: filter 0.15s ease;
+    }
+    .btn:hover { filter: brightness(1.1); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <span class="pill">Landing Pages & High-Converting Web UI</span>
+      <h1>معرض أعمال صفحات الهبوط التسويقية</h1>
+      <p>نماذج احترافية متجاوبة مع جميع الشاشات، سريعة التحميل، ومصممة لرفع معدل التحويل والمبيعات عبر الواتساب ونماذج الطلب الفوري.</p>
+    </div>
+
+    <div class="grid">
+      <article class="card">
+        <div class="thumb">
+          <img src="project-1-fashion-cod/assets/hero-set.jpg" alt="صفحة هبوط بيع منتج ملابس">
+        </div>
+        <div class="body">
+          <div>
+            <span class="tag">تجارة إلكترونية | الدفع عند الاستلام</span>
+            <h2>نوفا وير — صفحة بيع منتج + واتساب</h2>
+            <p>اختيار الباقات، الألوان والمقاسات مع دليل مقاسات، عداد تنازلي، حساب الشحن التلقائي، وتأكيد الطلب عبر واتساب.</p>
+          </div>
+          <a href="project-1-fashion-cod/index.html" class="btn">معاينة المشروع الأول ↗</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb">
+          <img src="project-2-medical-clinic/assets/clinic-hero.jpg" alt="صفحة هبوط عيادة طبية">
+        </div>
+        <div class="body">
+          <div>
+            <span class="tag">قطاع طبي | حجز مواعيد</span>
+            <h2>مركز إيليت سمايل — حجز استشارات طبية</h2>
+            <p>استعراض الخدمات والأطباء، ربط الخدمة المختارة تلقائياً بنظام حجز التاريخ والمواعيد المتاحة وإصدار تذكرة الحجز.</p>
+          </div>
+          <a href="project-2-medical-clinic/index.html" class="btn">معاينة المشروع التاني ↗</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb">
+          <img src="project-3-luxury-realestate/assets/compound-hero.jpg" alt="صفحة هبوط عقارات فاخرة">
+        </div>
+        <div class="body">
+          <div>
+            <span class="tag">عقارات واستثمار | حاسبة أقساط</span>
+            <h2>كمبوند الروضة — صفحة عقارية فاخرة</h2>
+            <p>تصميم داكن بلمسة ذهبية فاخرة، عرض المساحات والوحدات، حاسبة أقساط تفاعلية بالـ Sliders، ونموذج طلب البروشور.</p>
+          </div>
+          <a href="project-3-luxury-realestate/index.html" class="btn">معاينة المشروع التالت ↗</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</body>
+</html>
